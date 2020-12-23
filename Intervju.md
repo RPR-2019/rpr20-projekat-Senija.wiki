@@ -1,5 +1,5 @@
 * Da li treba smisliti neke sifrovane registracije da bi se osigurala anonimnost?
-* Ako je odgovor na predhodno pitanje da na koji nacin to obaviti?
+* Ako je odgovor na prethodno pitanje da na koji nacin to obaviti?
 * Da li treba u aplikaciji imati podatke o tome ko je glasao a ko ne?
 * Da li je dozvoljeno vise puta glasati?
 * Da li treba podrzavati dva jezika (Bosanski/Engleski)?
