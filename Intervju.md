@@ -5,7 +5,7 @@
 * Da li treba podrzavati dva jezika (Bosanski/Engleski)?
 * Da li treba imati neki help menu za demostraciju glasova?
 * Je li dobra ideja da se log in samo sa nekim random korisnickim imenom i random dodijeljenom sifrom o kojoj samo korisnik ima saznanje?
-* Trebali prihvati formular koji nije nista check i da se o smatra kao da je iksiran glasacki list ili treba posebno opciju iksiranja napraviti?
+* Treba li prihvati formular koji nije nista iznacio od opcija i  da se to smatra kao da je iksiran glasacki list ili treba posebno opciju iksiranja napraviti?
 
 
 
